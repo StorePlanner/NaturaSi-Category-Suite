@@ -1,5 +1,5 @@
 END USER LICENSE AGREEMENT (EULA) & TERMS OF USE
-NaturaSì Relex Category Optimizer (V4.2.14 BETA)
+NaturaSì Relex Category Optimizer (V4.2.15 BETA)
 
 Copyright (c) 2026 Massimo Maggipinto
 

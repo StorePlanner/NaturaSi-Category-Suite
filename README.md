@@ -1,6 +1,6 @@
 <p align="center"><img src="NaturaSi_Category_Optimizer_Logo.png" alt="NaturaSì Category Optimizer" width="460"></p>
 
-# NaturaSì Relex Category Optimizer · V4.2.14 BETA
+# NaturaSì Relex Category Optimizer · V4.2.15 BETA
 
 Strumento interno del Team B.U. Grocery di EcorNaturaSì per gli store planner di sede. Legge l'export RELEX di un negozio (.xlsx) e propone minimi, massimi e interventi di assortimento in cinque tab: Setup, Diagnostica, Razionalizzazione, Sviluppo e Rollout.
 
